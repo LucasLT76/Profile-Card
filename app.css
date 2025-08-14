@@ -1,0 +1,81 @@
+body {
+    background-color: blanchedalmond;
+   
+}
+img {
+    width: 95%;
+    height: auto;
+    border-radius: 2%;
+    display: block;
+   margin-top: 35px;
+   margin-left: 75px;
+}
+.card {
+    border: 1px solid;
+   border-radius:1%;
+   border-color: whitesmoke;
+   background-color: whitesmoke;
+   margin-top:10%;
+   margin-left: 25%;
+   margin-right:25%;
+   padding-right: 5%;
+   overflow: hidden;
+}
+.charset {
+    margin-left: 40px;
+}
+
+.card1 {
+    border: 1px solid;
+    border-color: rgb(238, 200, 238);
+    background-color:  rgb(238, 200, 238);
+    margin: auto;
+    border-radius: 12px;
+    margin-right: 25px;
+}
+.prep-heading {
+    color: violet;
+    margin-left: 10px;
+}
+.prep-list li::marker {
+  color: violet;
+}
+.ingredients-heading{
+color:  rgb(210, 83, 83);
+}
+.ingredients-list li::marker {
+ color: rgb(210, 83, 83);
+}
+.Intruc-head {
+ color: rgb(210, 83, 83);
+}
+.Instruc-list li::marker {
+color: rgb(210, 83, 83);
+}
+.Nutrition {
+color: rgb(210, 83, 83);
+}
+.chart  {
+ margin: auto;
+}
+
+.chart-row1{
+ display: flex;
+ justify-content: space-between;
+  padding-right:40%;
+}
+.chart-row2{
+ display: flex;
+ justify-content: space-between;
+  padding-right:40%;
+}
+.chart-row3{
+ display: flex;
+ justify-content: space-between;
+  padding-right:40%;
+}
+.chart-row4{
+ display: flex;
+ justify-content: space-between;
+  padding-right:40%;
+}
